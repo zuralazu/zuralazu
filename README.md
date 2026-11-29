@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1500&color=8B949E&center=true&vCenter=true&width=520&height=50&lines=hi%2C+i'm+azzura+%E2%9C%A6;mobile+%26+web+developer;building+things+with+flutter" alt="hi, i'm azzura" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1500&color=8B949E&center=true&vCenter=true&width=520&height=50&lines=hi%2C+i'm+azzura+%E2%9C%A6;mobile+%26+web+developer;intern+%40+bri" alt="hi, i'm azzura" />
 
-<sub>informatics student @ politeknik caltex riau · based in indonesia 🇮🇩</sub>
+<sub>informatics graduate · politeknik caltex riau · based in indonesia 🇮🇩</sub>
 
 <br/><br/>
 
@@ -17,10 +17,10 @@
 ### ✦ about
 
 ```txt
-→ currently   building a maintenance app in flutter (final project)
-→ learning    flutter for mobile development
-→ exploring   deep learning with python
-→ also does   web stuff — laravel, php, tailwind
+→ currently   intern @ bri — retail transactions
+→ building    tsa pemeliharaan mobile, still leveling it up
+→ graduated   informatics, politeknik caltex riau
+→ also does   web stuff (laravel, php, tailwind) & deep learning (python)
 ```
 
 ### ✦ stack
@@ -33,7 +33,7 @@
 
 | | |
 | --- | --- |
-| **[tsa-pemeliharaan-mobile](https://github.com/zuralazu/TSA-Pemeliharaan-Mobile)** | final project — maintenance app · `flutter` |
+| **[tsa-pemeliharaan-mobile](https://github.com/zuralazu/TSA-Pemeliharaan-Mobile)** | maintenance app, final project & still evolving · `flutter` |
 | **[deeplearning-web](https://github.com/zuralazu/deeplearning-web)** | deep learning model on the web · `python` |
 | **[sistem-prestasi](https://github.com/zuralazu/sistem_prestasi)** | student achievement system · `php` |
 | **[papan-digital](https://github.com/zuralazu/papan-digital)** | digital board app · `javascript` |
