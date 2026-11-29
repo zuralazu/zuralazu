@@ -1,36 +1,53 @@
-## Hello, i'm Azzura Lazuardy  👋
+<div align="center">
 
-![indira](img/hehe2.png)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1500&color=8B949E&center=true&vCenter=true&width=520&height=50&lines=hi%2C+i'm+azzura+%E2%9C%A6;mobile+%26+web+developer;building+things+with+flutter" alt="hi, i'm azzura" />
 
-<!--
-**zuralazu/zuralazu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>informatics student @ politeknik caltex riau · based in indonesia 🇮🇩</sub>
 
-Here are some ideas to get you started:
+<br/><br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![portfolio](https://img.shields.io/badge/portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://portofolio-tawny-psi-60.vercel.app)
+[![linkedin](https://img.shields.io/badge/linkedin-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azzura-lazuardy-a88793217/)
+[![instagram](https://img.shields.io/badge/instagram-0d1117?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zuralazu)
 
-- 🔭 I’m currently studying at the **Politeknik Caltex Riau**
-- 🌱 I’m currently learning **Flutter** for Mobile Development
-- 😄 I’m currently developing a [**mobile application**](https://github.com/zuralazu/TSA-Pemeliharaan-Mobile)
+</div>
 
-##### Skills
-[![My Skills](https://skillicons.dev/icons?i=html,php,laravel,kotlin,dart,python,tailwind&theme=light)](https://skillicons.dev)
+<br/>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-B125EA?style=for-the-badge&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white}" /> <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+### ✦ about
 
-##### Find me on    
-![https://instagram.com/zuralazu](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![https://www.linkedin.com/in/azzura-lazuardy-a88793217/](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+```txt
+→ currently   building a maintenance app in flutter (final project)
+→ learning    flutter for mobile development
+→ exploring   deep learning with python
+→ also does   web stuff — laravel, php, tailwind
+```
 
+### ✦ stack
 
-##### Stats
-[![Azzura's GitHub stats](https://github-readme-stats.vercel.app/api?username=zuralazu&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,php,laravel,python,js,html,tailwind,mysql,git&theme=dark&perline=11" alt="tech stack" />
+</a>
 
+### ✦ selected work
 
+| | |
+| --- | --- |
+| **[tsa-pemeliharaan-mobile](https://github.com/zuralazu/TSA-Pemeliharaan-Mobile)** | final project — maintenance app · `flutter` |
+| **[deeplearning-web](https://github.com/zuralazu/deeplearning-web)** | deep learning model on the web · `python` |
+| **[sistem-prestasi](https://github.com/zuralazu/sistem_prestasi)** | student achievement system · `php` |
+| **[papan-digital](https://github.com/zuralazu/papan-digital)** | digital board app · `javascript` |
+| **[portofolio](https://github.com/zuralazu/portofolio)** | my personal site · `javascript` |
+
+### ✦ activity
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zuralazu&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&icon_color=8b949e&text_color=8b949e&ring_color=8b949e" alt="github stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuralazu&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=8b949e" alt="top languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>✦ always learning, always shipping ✦</sub>
+</div>
