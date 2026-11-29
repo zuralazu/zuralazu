@@ -18,7 +18,7 @@
 
 ```txt
 → currently   intern @ bri — retail transactions
-→ building    tsa pemeliharaan mobile, still leveling it up
+→ building    mora (personal finance app) & tsa pemeliharaan mobile
 → graduated   informatics, politeknik caltex riau
 → also does   web stuff (laravel, php, tailwind) & deep learning (python)
 ```
@@ -33,6 +33,7 @@
 
 | | |
 | --- | --- |
+| **[mora](https://github.com/zuralazu/mora)** | offline-first personal finance app, type `bakso 15rb gopay` and it's logged · `flutter` |
 | **[tsa-pemeliharaan-mobile](https://github.com/zuralazu/TSA-Pemeliharaan-Mobile)** | maintenance app, final project & still evolving · `flutter` |
 | **[deeplearning-web](https://github.com/zuralazu/deeplearning-web)** | deep learning model on the web · `python` |
 | **[sistem-prestasi](https://github.com/zuralazu/sistem_prestasi)** | student achievement system · `php` |
