@@ -10,15 +10,15 @@
 
 <br/>
 
-<img src="assets/h-about.svg" height="62" alt="about me" />
+<img src="assets/h-about.svg" height="62" alt="the lore" />
 
-<img src="assets/about.svg" width="100%" alt="currently intern at bank rakyat indonesia, BRI RO 2 Pekanbaru · building mora and tsa pemeliharaan mobile · graduated informatics engineering, politeknik caltex riau · also does web stuff and deep learning" />
+<img src="assets/about.svg" width="100%" alt="currently intern at bank rakyat indonesia, BRI RO 2 Pekanbaru · cooking mora and tsa pemeliharaan mobile · graduated informatics engineering, politeknik caltex riau · side quests: web stuff and deep learning" />
 
-<img src="assets/h-stack.svg" height="62" alt="my stack" />
+<img src="assets/h-stack.svg" height="62" alt="daily drivers" />
 
 <img src="assets/stack.svg" width="100%" alt="flutter, dart, kotlin, laravel, php, python, javascript, html, tailwind, mysql, git" />
 
-<img src="assets/h-work.svg" height="62" alt="selected work" />
+<img src="assets/h-work.svg" height="62" alt="stuff i built" />
 
 <p align="center">
   <a href="https://github.com/zuralazu/mora"><img src="assets/card-mora.svg" width="49%" alt="mora — offline-first personal finance app" /></a>
@@ -35,7 +35,7 @@ more →
 <a href="https://github.com/zuralazu/portofolio">portofolio</a>
 </sub></p>
 
-<img src="assets/h-activity.svg" height="62" alt="activity" />
+<img src="assets/h-activity.svg" height="62" alt="the receipts" />
 
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=zuralazu&show_icons=true&hide_rank=true&custom_title=STATS&border_radius=0&border_color=111111&bg_color=111111&title_color=F5C518&text_color=F3EEE2&icon_color=E23B2E&ring_color=F5C518" alt="github stats" />
@@ -53,4 +53,4 @@ more →
   </picture>
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="always learning, always shipping" />
+<img src="assets/footer.svg" width="100%" alt="no thoughts, just commits" />

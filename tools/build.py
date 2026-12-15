@@ -154,7 +154,7 @@ def banner():
     s.add(star(488, 258, 28, BLU, rot=10))
     s.add(sparkle(505, 40, 16, BLK))
     # "hi, i'm" sticker
-    label(s, 110, 30, "HI, I'M", 17, BLK, WHT, rot=-6, border=BLK)
+    label(s, 110, 30, "HEY, IT'S", 17, BLK, WHT, rot=-6, border=BLK)
     # AZZURA cut-out tiles
     tiles = [(BLK, YEL), (WHT, BLK), (RED, WHT), (BLK, WHT), (BLU, WHT), (WHT, RED)]
     rots = [-5, 3, -2, 5, -4, 3]
@@ -170,7 +170,7 @@ def banner():
     label(s, 44, 205, "MOBILE & WEB DEVELOPER", 18, WHT, BLK, rot=-2, shadow=RED)
     label(s, 92, 246, "INTERN @ BRI RO 2 PEKANBARU", 16, WHT, BLU, rot=1.5, border=BLK)
     # right side typography stack
-    for i, (word, col) in enumerate([("BUILD", YEL), ("SHIP", WHT), ("REPEAT", RED)]):
+    for i, (word, col) in enumerate([("CODE.", YEL), ("SHIP.", WHT), ("SLEEP?", RED)]):
         s.text(800, 92 + i * 66, word, "PB", 58, col, anchor="end",
                extra=f' transform="rotate(-4 800 {92 + i*66})"')
     s.add(arrow(578, 277, 22, YEL, 3))
@@ -222,9 +222,9 @@ def about():
         s.add(f'<line x1="20" x2="802" y1="{58 + i*34}" y2="{58 + i*34}" stroke="#D8CFBC" stroke-width="1"/>')
     rows = [
         ("CURRENTLY", "intern @ bank rakyat indonesia — BRI RO 2 Pekanbaru", RED),
-        ("BUILDING", "mora (personal finance app) & tsa pemeliharaan mobile", BLK),
+        ("COOKING", "mora (personal finance app) & tsa pemeliharaan mobile", BLK),
         ("GRADUATED", "informatics engineering, politeknik caltex riau", BLU),
-        ("ALSO DOES", "web stuff (laravel, php, tailwind) & deep learning (python)", BLK),
+        ("SIDE QUESTS", "web stuff (laravel, php, tailwind) & deep learning (python)", BLK),
     ]
     for i, (k, v, c) in enumerate(rows):
         y = 40 + i * 46
@@ -296,11 +296,11 @@ def card(name, num, title, desc, tags, bg, rot):
 # ---------------------------------------------------------------- footer
 def footer():
     W, H = 830, 90
-    s = SVG(W, H, "always learning, always shipping")
+    s = SVG(W, H, "no thoughts, just commits")
     s.add(f'<polygon points="0,30 830,14 830,70 0,82" fill="{BLK}"/>')
     s.add(f'<polygon points="0,36 830,20 830,64 0,76" fill="{YEL}"/>')
     s.add(f'<polygon points="0,36 830,20 830,64 0,76" fill="url(#dots)" opacity="0.6"/>')
-    s.text(415, 58, "ALWAYS LEARNING  ·  ALWAYS SHIPPING", "PB", 22, BLK, anchor="middle", spacing=2,
+    s.text(415, 58, "NO THOUGHTS  ·  JUST COMMITS", "PB", 22, BLK, anchor="middle", spacing=2,
            extra=' transform="rotate(-1 415 50)"')
     s.add(star(70, 50, 20, RED, rot=8))
     s.add(star(760, 42, 20, BLU, rot=-8))
@@ -309,8 +309,8 @@ def footer():
 
 if __name__ == "__main__":
     banner()
-    for n, t, r in [("about", "ABOUT ME", -2), ("stack", "MY STACK", 1.5),
-                    ("work", "SELECTED WORK", -1.5), ("activity", "ACTIVITY", 2)]:
+    for n, t, r in [("about", "THE LORE", -2), ("stack", "DAILY DRIVERS", 1.5),
+                    ("work", "STUFF I BUILT", -1.5), ("activity", "THE RECEIPTS", 2)]:
         header(n, t, r)
     button("portfolio", "PORTFOLIO", YEL, BLK, -3)
     button("linkedin", "LINKEDIN", BLU, WHT, 2)
